@@ -1,0 +1,11 @@
+/*.pdf
+/*.docx
+/*.jpg
+/*.JPG
+/*.jpeg
+/*.png
+/counter-admin-key.txt
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/

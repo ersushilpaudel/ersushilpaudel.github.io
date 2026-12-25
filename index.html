@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Every asset is served from this origin: no CDNs, no external fonts, no
+     inline script or style. The one exception is connect-src, which allows the
+     footer visit counter to reach abacus.jasoncameron.dev and nothing else —
+     that host can return JSON but can never execute script here. -->
+<meta http-equiv="Content-Security-Policy" content="
+  default-src 'none';
+  script-src 'self';
+  style-src 'self';
+  img-src 'self' data:;
+  font-src 'self';
+  connect-src https://abacus.jasoncameron.dev;
+  form-action 'none';
+  base-uri 'none';
+  frame-ancestors 'none';
+  upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+
+<title>Sushil Paudel — PhD Candidate, Electrical and Computer Engineering</title>
+<meta name="description" content="Sushil Paudel — PhD candidate in Electrical and Computer Engineering at Georgia Southern University. Research on nonlinear and adaptive control of power electronic converters: DC-bus voltage regulation of VSC-, MMC- and SST-interfaced AC/DC systems, non-minimum-phase dynamics, and HIL/PHIL validation.">
+<meta name="author" content="Sushil Paudel">
+
+<link rel="canonical" href="https://ersushilpaudel.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://ersushilpaudel.github.io/">
+<meta property="og:title" content="Sushil Paudel — PhD Candidate, Electrical and Computer Engineering">
+<meta property="og:description" content="Nonlinear and adaptive control of power electronic converters: DC-bus voltage regulation of VSC-, MMC- and SST-interfaced AC/DC systems, non-minimum-phase dynamics, and HIL/PHIL validation.">
+<meta property="og:image" content="https://ersushilpaudel.github.io/assets/photo.jpg">
+<meta name="twitter:card" content="summary">
+
+<!-- GitHub Pages lets browsers reuse assets for 10 minutes, so a fresh page
+     can run last version's cached main.js — which once left the visit counter
+     calling a host the new CSP blocks. The ?v= ties each asset to this page:
+     bump it whenever style.css, theme.js or main.js changes. -->
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css?v=2026-12-25">
+<script src="assets/theme.js?v=2026-12-25"></script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="nav-brand" href="#top">Sushil&nbsp;Paudel</a>
+    <nav class="nav-links" aria-label="Section navigation">
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#service">Service</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="theme" class="theme-btn" type="button" aria-label="Switch colour theme">
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13.4A8.2 8.2 0 1 1 10.6 4a6.6 6.6 0 0 0 9.4 9.4z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ───────────────────────── hero ───────────────────────── -->
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div class="hero-text reveal">
+        <p class="eyebrow">Georgia Southern University · Statesboro, GA</p>
+        <h1>Sushil Paudel</h1>
+        <p class="role">PhD Candidate &amp; Graduate Research Assistant, Electrical and Computer Engineering</p>
+        <p class="advisor">Advised by <strong>Dr. Masoud Davari</strong></p>
+        <p class="lede">
+          I work on <strong>nonlinear and adaptive control of power electronic converters</strong> —
+          regulating the DC bus of VSC-, MMC- and SST-interfaced AC/DC systems, where
+          non-minimum-phase dynamics, uncertainty, and disturbance make conventional regulation fall apart.
+        </p>
+        <p class="seeking">
+          Open to <strong>converter-control roles</strong> in industry, on R&amp;D teams, and in postdoctoral or university research.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="mailto:sp25415@georgiasouthern.edu">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg>
+            Email
+          </a>
+          <a class="btn" href="https://scholar.google.com/citations?user=7NY9Jo8AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 2 9.2l10 5.2 10-5.2z"/><path d="M6 11.4V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.6"/></svg>
+            Google Scholar
+          </a>
+          <a class="btn" href="https://orcid.org/0009-0005-2759-9986" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10.8" r="2.1"/><path d="M5.9 16.2a3.3 3.3 0 0 1 6.2 0M14.5 10h4M14.5 13.5h3"/></svg>
+            ORCID
+          </a>
+          <a class="btn" href="https://www.linkedin.com/in/sushilpaudel/" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2.5"/><path d="M7.5 10.5V17M7.5 7.5v.01M11.5 17v-3.6a2.1 2.1 0 0 1 4.2 0V17"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-photo reveal">
+        <div class="photo-frame">
+          <img src="assets/photo.jpg" alt="Portrait of Sushil Paudel" id="portrait" width="640" height="800">
+          <div class="monogram" id="monogram" hidden aria-hidden="true">SP</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────────── Nepal → USA journey ─────────────────── -->
+  <section class="journey" aria-label="Background">
+    <!-- Everest at full strength; the text sits on solid panels in front of it. -->
+    <div class="ranges" aria-hidden="true"></div>
+
+    <div class="wrap journey-inner">
+      <div class="j-place reveal">
+        <img class="flag flag-np" src="assets/flag-nepal.svg"
+             alt="Flag of Nepal" width="72" height="88">
+        <div class="j-text">
+          <strong>Pulchowk Campus, IOE</strong>
+          <span>Tribhuvan University · Lalitpur, Nepal · B.E.&nbsp;2016, M.Sc.&nbsp;2019</span>
+        </div>
+      </div>
+
+      <div class="j-arc" aria-hidden="true">
+        <svg class="arc-over" viewBox="0 0 160 46">
+          <path d="M6 38 Q80 -6 148 34" fill="none" stroke="currentColor" vector-effect="non-scaling-stroke"
+                stroke-width="1.8" stroke-dasharray="5 6" stroke-linecap="round"/>
+          <circle cx="6" cy="38" r="3.4" fill="currentColor"/>
+          <path d="M141 27 L154 33 L142 40 L144.5 33.5Z" fill="currentColor"/>
+        </svg>
+        <!-- phones stack the two panels, so the arc becomes a plain down arrow -->
+        <svg class="arc-down" viewBox="0 0 24 24">
+          <path d="M12 3v17M5 13l7 7 7-7" fill="none" stroke="currentColor"
+                stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+
+      <div class="j-place reveal">
+        <img class="flag flag-us" src="assets/flag-usa.svg"
+             alt="Flag of the United States" width="114" height="60">
+        <div class="j-text">
+          <strong>Georgia Southern University</strong>
+          <span>Statesboro, Georgia, USA · PhD&nbsp;2025&nbsp;–&nbsp;2027 (expected)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────── research focus ───────────────────── -->
+  <section id="research" class="sec">
+    <div class="wrap">
+      <h2 class="sec-title"><span class="num">01</span>Research</h2>
+
+      <p class="sec-lede reveal">
+        PhD candidate in Electrical and Computer Engineering at the Laboratory for Advanced Power
+        and Energy Systems (LAPES), Georgia Southern University. My research is nonlinear and
+        adaptive control of power electronic converters — DC-link voltage regulation in VSC-based
+        AC/DC systems, modular multilevel converters and solid-state transformers — taken from
+        Lyapunov-based design through simulation to hardware-in-the-loop validation.
+      </p>
+
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card-ico">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18V9M9 18V5M14 18v-6M19 18v-9M3 21h18"/></svg>
+          </div>
+          <h3>DC-Bus Voltage Regulation</h3>
+          <p>Control strategies for the DC link in VSC-based AC/DC systems, covering two-level converters, modular multilevel converters (MMCs) and solid-state transformers (SSTs).</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-ico">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l2.5-7 5 14L17 12h4"/></svg>
+          </div>
+          <h3>Non-Minimum-Phase Dynamics</h3>
+          <p>Characterizing the right-half-plane zeros of DC-bus dynamics and how they constrain controller design and achievable bandwidth.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-ico">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9"/><path d="M12 3v9l6.4 6.4"/></svg>
+          </div>
+          <h3>Nonlinear &amp; Adaptive Control</h3>
+          <p>Lyapunov-based controllers — barrier Lyapunov function (BLF), neuro-adaptive (RBF neural network) and prescribed-performance control (PPC) — for nonlinear, uncertain and disturbance-prone conditions.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-ico">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+          </div>
+          <h3>HIL &amp; PHIL Validation</h3>
+          <p>Controllers taken from MATLAB/Simulink into hardware-in-the-loop and power-hardware-in-the-loop experiments at LAPES — RTDS NovaCor with Spitzenberger &amp; Spies amplifiers.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────── publications ───────────────────── -->
+  <section id="publications" class="sec alt">
+    <div class="wrap">
+      <h2 class="sec-title"><span class="num">02</span>Publications</h2>
+
+      <h3 class="pub-group reveal">Journal Articles · In Press</h3>
+      <ol class="pubs">
+        <li class="pub reveal" data-ref="J1">
+          <p class="pub-title">Non-Minimum-Phase DC-Bus Voltage Dynamics and Control of VSC-Based AC/DC Systems: A Unified Review of Classical, Advanced, and Emerging Learning- and AI-Based Control Strategies and Applications</p>
+          <p class="pub-authors"><strong>S. Paudel</strong>, M. Davari, W. Gao, F. Blaabjerg, M. S. Sadabadi, M. Liserre, M. Karimi-Ghartemani, O. Qasem, K. Al-Haddad, and T. Chai</p>
+          <p class="pub-venue">
+            IEEE Journal of Emerging and Selected Topics in Industrial Electronics, 2026 ·
+            <a href="https://doi.org/10.1109/JESTIE.2026.3763350" target="_blank" rel="noopener noreferrer">doi:10.1109/JESTIE.2026.3763350</a>
+          </p>
+        </li>
+      </ol>
+
+      <h3 class="pub-group reveal">Journal Articles · Published</h3>
+      <ol class="pubs">
+        <li class="pub reveal" data-ref="J2">
+          <p class="pub-title">A Simple Method for Controlling Buck-Boost SEPIC H-Bridge Inverter</p>
+          <p class="pub-authors">L. H. Pratomo, <strong>S. Paudel</strong>, and B. K. Cahyadi</p>
+          <p class="pub-venue">
+            International Journal of Applied Power Engineering, vol. 13, no. 3, pp. 670–678, Sep. 2024 ·
+            <a href="https://doi.org/10.11591/ijape.v13.i3.pp670-678" target="_blank" rel="noopener noreferrer">doi:10.11591/ijape.v13.i3.pp670-678</a>
+          </p>
+        </li>
+
+        <li class="pub reveal" data-ref="J3">
+          <p class="pub-title">Prediction of the Remaining Useful Life of Lithium-Ion Battery Using Multilayer Perceptron</p>
+          <p class="pub-authors">B. Pancha, <strong>S. Paudel</strong>, B. Thapaliya, T. Siewerski, and D. Niraula</p>
+          <p class="pub-venue">
+            International Journal of Electrical Components and Energy Conversion, vol. 10, no. 1, pp. 1–17, Oct. 2024 ·
+            <a href="https://doi.org/10.11648/j.ijecec.20241001.11" target="_blank" rel="noopener noreferrer">doi:10.11648/j.ijecec.20241001.11</a>
+          </p>
+        </li>
+      </ol>
+
+      <h3 class="pub-group reveal">Conference Papers</h3>
+      <ol class="pubs">
+        <li class="pub reveal" data-ref="C1">
+          <p class="pub-title">The Influence of Load Growth on Nepal's Distribution Network: Examining the Integration of Electric Cooking Stoves</p>
+          <p class="pub-authors">P. K. Shah and <strong>S. Paudel</strong></p>
+          <p class="pub-venue">
+            Proc. 15th International Conference on Software, Knowledge, Information Management and Applications (SKIMA), pp. 12–17, Dec. 2023 ·
+            <a href="https://doi.org/10.1109/SKIMA59232.2023.10387328" target="_blank" rel="noopener noreferrer">doi:10.1109/SKIMA59232.2023.10387328</a>
+          </p>
+        </li>
+      </ol>
+
+      <h3 class="pub-group reveal">In Preparation</h3>
+      <ol class="pubs">
+        <li class="pub reveal" data-ref="P1">
+          <p class="pub-title">Relaxed Barrier Lyapunov Function Control of the Non-Minimum-Phase DC-Voltage Power Port of Solid-State Transformer Front Ends Under Converter Limits</p>
+          <p class="pub-authors"><strong>S. Paudel</strong>, <em>et al.</em></p>
+        </li>
+
+        <li class="pub reveal" data-ref="P2">
+          <p class="pub-title">Stability-Aware Barrier Adaptive Control of HVDC Links: Arm Energy Effects on the Non-Minimum-Phase Constraint</p>
+          <p class="pub-authors"><strong>S. Paudel</strong>, <em>et al.</em></p>
+        </li>
+      </ol>
+
+      <p class="pub-more reveal">
+        Full list on
+        <a href="https://scholar.google.com/citations?user=7NY9Jo8AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google&nbsp;Scholar</a>
+        and
+        <a href="https://orcid.org/0009-0005-2759-9986" target="_blank" rel="noopener noreferrer">ORCID</a>.
+      </p>
+    </div>
+  </section>
+
+  <!-- ───────────────────── experience ───────────────────── -->
+  <section id="experience" class="sec">
+    <div class="wrap">
+      <h2 class="sec-title"><span class="num">03</span>Experience</h2>
+
+      <div class="timeline">
+
+        <div class="tl-item reveal">
+          <div class="tl-when">01/2025 — Present</div>
+          <div class="tl-body">
+            <h3>Graduate Research Assistant</h3>
+            <p class="tl-org">Laboratory for Advanced Power and Energy Systems (LAPES), Georgia Southern University · Statesboro, Georgia</p>
+            <ul>
+              <li>Developing Lyapunov-based nonlinear controllers — barrier Lyapunov function (BLF), neuro-adaptive (RBF neural network) and prescribed-performance control (PPC) — for DC-bus voltage regulation of VSC-, MMC- and SST-interfaced AC/DC systems.</li>
+              <li>Studying non-minimum-phase DC-bus dynamics (right-half-plane zeros) and their effect on controller design.</li>
+              <li>Collaborated on proposing the control and modulation scheme of a symmetric π-type dual-active-bridge (DAB) converter, validated by PHIL.</li>
+              <li>Validating controllers through MATLAB/Simulink simulation and HIL/PHIL experiments.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-when">01/2025 — Present</div>
+          <div class="tl-body">
+            <h3>Graduate Teaching Assistant</h3>
+            <p class="tl-org">Department of Electrical and Computer Engineering, Georgia Southern University · Statesboro, Georgia</p>
+            <ul>
+              <li>Lead and assist undergraduate laboratory sessions, including ENGR 2131 (Electronics and Circuit Analysis).</li>
+              <li>Conducted replacement classes for Circuit Analysis I; developed pre-lab simulations for circuit concepts.</li>
+              <li>Grade homework, quizzes and examinations for ENGR 1731, 2131, 2334 and 2341, and EENG 3241, 3337, 3341, 3345 and 5431; tutor students in undergraduate electrical engineering subjects.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-when">Spring 2026</div>
+          <div class="tl-body">
+            <h3>Instructor of Record — EENG 3345 Laboratory</h3>
+            <p class="tl-org">Georgia Southern University · Statesboro, Georgia</p>
+            <ul>
+              <li>Responsible for laboratory instruction, assessment and final grades for the course laboratory.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-when">04/2017 — 12/2024</div>
+          <div class="tl-body">
+            <h3>Senior Lecturer &amp; Acting Chief, Research, Training and Consultancy Division</h3>
+            <p class="tl-org">Kantipur Engineering College (KEC), affiliated with Tribhuvan University · Lalitpur, Nepal</p>
+            <ul>
+              <li>Taught undergraduate electrical engineering courses; coordinated research, training and consultancy.</li>
+            </ul>
+
+            <div class="sub">
+              <h4>Co-Principal Investigator — eACCESS Project <span class="tl-when-sm">12/2019 — 05/2024</span></h4>
+              <p class="tl-org">Funded by the European Union (EACEA) · Lalitpur, Nepal</p>
+              <ul>
+                <li>Co-wrote the funded project proposal in collaboration with the University of the West of Scotland, UK.</li>
+                <li>Prepared technical specifications for the power electronics and automation laboratory (eACCESS-APEL).</li>
+                <li>Revised the curricula of three undergraduate electrical engineering courses.</li>
+                <li>Contributed to project planning, risk assessment and management as the electrical engineering Co-PI.</li>
+                <li>Took part in power system and microgrid laboratory activities that resulted in two publications.</li>
+              </ul>
+            </div>
+
+            <div class="sub">
+              <h4>Co-Principal Investigator — YETIS Project <span class="tl-when-sm">12/2019 — 05/2025</span></h4>
+              <p class="tl-org">Funded by UK Research and Innovation (UKRI) · Lalitpur, Nepal</p>
+              <ul>
+                <li>Prepared a report on power system control strategies and future requirements for protection and metering.</li>
+                <li>Assisted in fabricating optical current and voltage transducers for Nepal's 33&nbsp;kV distribution network.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-when">2016 — 2017</div>
+          <div class="tl-body">
+            <h3>Trainee Electrical Engineer</h3>
+            <p class="tl-org">Sipradi Trading Pvt. Ltd. (Tata Motors, Nepal)</p>
+            <ul>
+              <li>Proposed an electrical energy audit plan for the industrial power distribution system and inspected its maintenance.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────── education ───────────────────── -->
+  <section id="education" class="sec alt">
+    <div class="wrap">
+      <h2 class="sec-title"><span class="num">04</span>Education</h2>
+
+      <div class="timeline">
+        <div class="tl-item reveal">
+          <div class="tl-when">01/2025 — 12/2027 (expected)</div>
+          <div class="tl-body">
+            <h3>Ph.D. in Engineering (Electrical and Computer Engineering Concentration)</h3>
+            <p class="tl-org">Georgia Southern University · Statesboro, Georgia</p>
+            <p><em>Dissertation:</em> DC-Bus Voltage Regulation to Tackle Non-Minimum-Phase Dynamics of AC/DC Systems.</p>
+            <p><em>Advisor:</em> Dr. Masoud Davari</p>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-when">2017 — 2019</div>
+          <div class="tl-body">
+            <h3>M.Sc. in Renewable Energy Engineering</h3>
+            <p class="tl-org">Pulchowk Campus, Institute of Engineering, Tribhuvan University · Lalitpur, Nepal</p>
+            <p><em>Thesis:</em> Evaluating the Effect of Policies, Vehicle Attributes, and Charging Infrastructure on Electric Vehicle Diffusion in Kathmandu Valley of Nepal.</p>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-when">2012 — 2016</div>
+          <div class="tl-body">
+            <h3>B.E. in Electrical Engineering</h3>
+            <p class="tl-org">Pulchowk Campus, Institute of Engineering, Tribhuvan University · Lalitpur, Nepal</p>
+            <p><em>Final-Year Project:</em> Universal Power Converter for Micro-Hydropower Plants Using Instantaneous Power (<i>p</i>-<i>q</i>) and Synchronous Reference Frame (<i>d</i>-<i>q</i>) Theories.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────── skills ───────────────────── -->
+  <section id="skills" class="sec">
+    <div class="wrap">
+      <h2 class="sec-title"><span class="num">05</span>Technical Skills</h2>
+
+      <div class="skills">
+        <div class="skill-group reveal">
+          <h3>Converters</h3>
+          <ul class="chips">
+            <li>Two-level VSCs</li><li>Modular multilevel converters (MMCs)</li><li>Solid-state transformers (SSTs)</li>
+            <li>Dual-active-bridge (DAB) converters</li><li>AC–DC</li><li>DC–AC</li><li>DC–DC</li>
+          </ul>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3>Control</h3>
+          <ul class="chips">
+            <li>Lyapunov-based nonlinear control</li><li>Backstepping</li><li>Barrier Lyapunov function (BLF) control</li>
+            <li>Neuro-adaptive control</li><li>Prescribed-performance control (PPC)</li><li>Cascaded <i>dq</i>-frame PI control</li>
+          </ul>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3>Simulation &amp; Testing</h3>
+          <ul class="chips">
+            <li>MATLAB / Simulink</li><li>PSS/E</li><li>RTDS NovaCor</li><li>Hardware-in-the-loop (HIL)</li><li>Power-hardware-in-the-loop (PHIL)</li>
+          </ul>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3>Power Systems</h3>
+          <ul class="chips">
+            <li>Power flow analysis</li><li>Grid stability</li><li>SCADA fundamentals</li>
+          </ul>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3>Tools</h3>
+          <ul class="chips">
+            <li>AutoCAD (single-line diagrams)</li><li>Microsoft Visio</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────── service ───────────────────── -->
+  <section id="service" class="sec alt">
+    <div class="wrap">
+      <h2 class="sec-title"><span class="num">06</span>Peer Review &amp; Memberships</h2>
+
+      <p class="sec-lede reveal">
+        Reviewer for five journals in power electronics and energy conversion —
+        <strong>90&nbsp;manuscripts</strong> reviewed since 2024.
+      </p>
+
+      <div class="reviews">
+        <div class="rev reveal">
+          <span class="rev-n">27</span>
+          <div>
+            <h3>IEEE Transactions on Industrial Electronics</h3>
+            <p>2025 — Present</p>
+          </div>
+        </div>
+        <div class="rev reveal">
+          <span class="rev-n">24</span>
+          <div>
+            <h3>IEEE Transactions on Transportation Electrification</h3>
+            <p>2025 — Present</p>
+          </div>
+        </div>
+        <div class="rev reveal">
+          <span class="rev-n">22</span>
+          <div>
+            <h3>IEEE Journal of Emerging and Selected Topics in Industrial Electronics</h3>
+            <p>2025 — Present</p>
+          </div>
+        </div>
+        <div class="rev reveal">
+          <span class="rev-n">16</span>
+          <div>
+            <h3>e-Prime — Advances in Electrical Engineering, Electronics and Energy</h3>
+            <p>2024 — 2026</p>
+          </div>
+        </div>
+        <div class="rev reveal">
+          <span class="rev-n">1</span>
+          <div>
+            <h3>IEEE Transactions on Power Electronics</h3>
+            <p>2026 — Present</p>
+          </div>
+        </div>
+      </div>
+
+      <p class="members reveal">
+        <strong>Memberships</strong>
+        IEEE Graduate Student Member · Student Member, ASNEngr
+      </p>
+    </div>
+  </section>
+
+  <!-- ───────────────────── contact ───────────────────── -->
+  <section id="contact" class="sec contact">
+    <div class="wrap">
+      <h2 class="contact-h">Get in Touch</h2>
+      <p class="contact-p">Seeking converter-control roles in industry and on R&amp;D teams, and open to postdoctoral and university positions. Always glad to talk research collaboration and grid integration.</p>
+
+      <div class="emails">
+        <a class="email" href="mailto:sp25415@georgiasouthern.edu">
+          <span class="email-tag">Georgia Southern University</span>
+          <span class="email-sub">Statesboro Campus, GA, USA</span>
+          <span class="email-addr">sp25415@georgiasouthern.edu</span>
+        </a>
+        <a class="email" href="mailto:erpaudelsushil@gmail.com">
+          <span class="email-tag">Personal</span>
+          <span class="email-addr">erpaudelsushil@gmail.com</span>
+        </a>
+        <a class="email" href="mailto:sushilpaudel@kec.edu.np">
+          <span class="email-tag">
+            <img class="email-logo" src="assets/kec-logo.png" alt=""
+                 width="128" height="128" loading="lazy" decoding="async">
+            Kantipur Engineering College
+          </span>
+          <span class="email-sub">Affiliated to Tribhuvan University, Nepal</span>
+          <span class="email-addr">sushilpaudel@kec.edu.np</span>
+        </a>
+      </div>
+
+      <div class="actions actions-center">
+        <a class="btn" href="https://scholar.google.com/citations?user=7NY9Jo8AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+        <a class="btn" href="https://orcid.org/0009-0005-2759-9986" target="_blank" rel="noopener noreferrer">ORCID</a>
+        <a class="btn" href="https://www.linkedin.com/in/sushilpaudel/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+
+      <p class="cv-note">Curriculum vitae available on request.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <p>© <span id="year">2026</span> Sushil Paudel · Statesboro, Georgia, USA</p>
+    <!-- Bump this date when the content changes. -->
+    <p class="foot-updated">Updated on <time datetime="2026-12-25">12/25/2026</time></p>
+    <p class="foot-visits" id="visits" hidden></p>
+    <!-- Licence condition of the background photograph, not decoration. -->
+    <p class="foot-credit">
+      Everest photograph by
+      <a href="https://commons.wikimedia.org/wiki/File:Mount_Everest_as_seen_from_Drukair2_PLW_edit.jpg" target="_blank" rel="noopener noreferrer">shrimpo1967</a>,
+      edited by Papa Lima Whiskey 2
+      (<a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener noreferrer">CC BY-SA 2.0</a>)
+    </p>
+  </div>
+</footer>
+
+<!-- A real anchor rather than a button: it still returns the visitor to the top
+     with scripting off, and `scroll-behavior: smooth` animates it for free. -->
+<a class="totop" id="totop" href="#top" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</a>
+
+<script src="assets/main.js?v=2026-12-25"></script>
+</body>
+</html>
